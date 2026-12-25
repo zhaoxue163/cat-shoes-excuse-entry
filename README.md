@@ -1,0 +1,7 @@
+# The Funniest One-Line Excuse for Being Late Because Your Cat Sat on Your Shoes
+
+[![make.fun · u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb) [![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb/zhaoxue163/cat-shoes-excuse-entry/rank.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb) [![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb/zhaoxue163/cat-shoes-excuse-entry/reward.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb)
+
+Entry for the make.fun competition "The Funniest One-Line Excuse for Being Late Because Your Cat Sat on Your Shoes", built with an AI agent. Running `main.py` writes exactly one English line to `/output/entry.txt`.
+
+Bounty page: https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb
